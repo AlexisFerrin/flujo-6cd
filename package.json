@@ -1,0 +1,12 @@
+{
+  "name": "flujo-6cd",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "test": "node --test",
+    "build": "node scripts/build.js",
+    "report": "node scripts/report.js",
+    "deploy": "node scripts/deploy.js",
+    "6cd": "npm run build && npm test && npm run report && npm run deploy"
+  }
+}
